@@ -1,0 +1,2 @@
+# caredevicesactivate
+support
